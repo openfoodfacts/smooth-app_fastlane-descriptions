@@ -7,7 +7,7 @@ workflows:
         - 'actions/checkout@v7.0.1'
     '.github/workflows/android-upload.yml':
         - 'actions/checkout@v7.0.1'
-        - 'ruby/setup-ruby@v1.351.0'
+        - 'ruby/setup-ruby@v1.353.0'
     '.github/workflows/auto-assign-pr.yml':
         - 'toshimaru/auto-author-assign@v3.1.1'
     '.github/workflows/check-android.yml':
@@ -15,7 +15,7 @@ workflows:
         - 'ashutoshgngwr/validate-fastlane-supply-metadata@v2.1.0'
     '.github/workflows/check-ios.yml':
         - 'actions/checkout@v7.0.1'
-        - 'ruby/setup-ruby@v1.351.0'
+        - 'ruby/setup-ruby@v1.353.0'
     '.github/workflows/codeql-analysis.yml':
         - 'actions/checkout@v7.0.1'
         - 'github/codeql-action@v4.39.7'
@@ -26,7 +26,7 @@ workflows:
         - 'actions/add-to-project@main'
     '.github/workflows/ios-upload.yml':
         - 'actions/checkout@v7.0.1'
-        - 'ruby/setup-ruby@v1.351.0'
+        - 'ruby/setup-ruby@v1.353.0'
     '.github/workflows/release-please.yml':
         - 'googleapis/release-please-action@v5.0.4'
     '.github/workflows/screenshots.yml':
@@ -84,9 +84,9 @@ dependencies:
         commit: 'sha1-27f1e904f8f8f51ba798e71484ab92895a74d0dc'
         owner_id: 16785467
         repo_id: 262236530
-    'ruby/setup-ruby@v1.351.0':
-        ref: 'v1.351.0'
-        commit: 'sha1-c04864c8440636611d91260c6d4f607989d5d39e'
+    'ruby/setup-ruby@v1.353.0':
+        ref: 'v1.353.0'
+        commit: 'sha1-34b365e1e32b15356c6b9ac5c747c8bcfc9ffd5b'
         owner_id: 210414
         repo_id: 231208785
     'toshimaru/auto-author-assign@v3.1.1':
